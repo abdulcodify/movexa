@@ -1,16 +1,70 @@
-# React + Vite
+# 🎬 Movexa – Movie Discovery Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Movexa is a movie discovery web application built using **React.js** and powered by the **TMDB API**. It allows users to explore popular movies, search for their favourite movies, and view detailed information about each movie.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🏠 **Home Page** – Discover popular and featured movies.
+- 🎥 **Explore Movies** – Browse popular movies from TMDB.
+- 🔍 **Search Movies** – Search movies by their titles.
+- 📄 **Movie Details** – View movie overview, genres, ratings, release dates, and runtime.
+- 📱 **Responsive Design** – Works across different screen sizes.
+- ⚡ **Dynamic Data** – Fetch real-time movie information using the TMDB API.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- Tailwind CSS
+- React Router DOM
+- TMDB API
+- Lucide React
+- Vite
 
-## Expanding the ESLint configuration
+## ⚙️ Installation & Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/abdulcodify/movexa.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd movexa
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env` file in the root directory:
+
+   ```env
+   VITE_TMDB_ACCESS_TOKEN=your_tmdb_access_token
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## 🔑 API
+
+This application uses the [TMDB API](https://developer.themoviedb.org/) to fetch movie information.
+
+You need a TMDB API Read Access Token to run the application.
+
+## 👨‍💻 Developer
+
+**Abdul Mulla**
+
+GitHub: [@abdulcodify](https://github.com/abdulcodify)
+
+---
+
+⭐ If you like this project, consider giving it a star!
